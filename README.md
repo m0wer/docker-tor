@@ -109,7 +109,7 @@ dedicated to this Tor container.
 ```yaml
 services:
   tor:
-    image: ghcr.io/m0wer/docker-tor:0.4.9.17
+    image: ghcr.io/m0wer/docker-tor:0.4.9.18
     restart: unless-stopped
     user: "1000:1000"
     command:
